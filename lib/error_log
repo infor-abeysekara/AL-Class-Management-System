@@ -1,0 +1,78 @@
+[21-Dec-2025 01:47:26 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'futuremi'@'fldc2.hostgrap.com' to database 'nfuturemi_al_class_db' in /home/futuremi/public_html/includes/connection.php:19
+Stack trace:
+#0 /home/futuremi/public_html/includes/connection.php(19): mysqli->__construct()
+#1 /home/futuremi/public_html/lib/gemini_chat_handler.php(12): include('/home/futuremi/...')
+#2 {main}
+  thrown in /home/futuremi/public_html/includes/connection.php on line 19
+[21-Dec-2025 01:54:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'futuremi'@'fldc2.hostgrap.com' to database 'nfuturemi_al_class_db' in /home/futuremi/public_html/includes/connection.php:19
+Stack trace:
+#0 /home/futuremi/public_html/includes/connection.php(19): mysqli->__construct()
+#1 /home/futuremi/public_html/lib/loginbackend.php(3): require_once('/home/futuremi/...')
+#2 {main}
+  thrown in /home/futuremi/public_html/includes/connection.php on line 19
+[21-Dec-2025 01:55:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'futuremi'@'fldc2.hostgrap.com' to database 'nfuturemi_al_class_db' in /home/futuremi/public_html/includes/connection.php:19
+Stack trace:
+#0 /home/futuremi/public_html/includes/connection.php(19): mysqli->__construct()
+#1 /home/futuremi/public_html/lib/loginbackend.php(3): require_once('/home/futuremi/...')
+#2 {main}
+  thrown in /home/futuremi/public_html/includes/connection.php on line 19
+[21-Dec-2025 01:55:50 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'futuremi'@'fldc2.hostgrap.com' to database 'nfuturemi_al_class_db' in /home/futuremi/public_html/includes/connection.php:19
+Stack trace:
+#0 /home/futuremi/public_html/includes/connection.php(19): mysqli->__construct()
+#1 /home/futuremi/public_html/lib/loginbackend.php(3): require_once('/home/futuremi/...')
+#2 {main}
+  thrown in /home/futuremi/public_html/includes/connection.php on line 19
+[21-Dec-2025 01:55:54 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'futuremi'@'fldc2.hostgrap.com' to database 'nfuturemi_al_class_db' in /home/futuremi/public_html/includes/connection.php:19
+Stack trace:
+#0 /home/futuremi/public_html/includes/connection.php(19): mysqli->__construct()
+#1 /home/futuremi/public_html/lib/loginbackend.php(3): require_once('/home/futuremi/...')
+#2 {main}
+  thrown in /home/futuremi/public_html/includes/connection.php on line 19
+[21-Dec-2025 01:56:44 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'futuremi'@'fldc2.hostgrap.com' to database 'nfuturemi_al_class_db' in /home/futuremi/public_html/includes/connection.php:19
+Stack trace:
+#0 /home/futuremi/public_html/includes/connection.php(19): mysqli->__construct()
+#1 /home/futuremi/public_html/lib/loginbackend.php(3): require_once('/home/futuremi/...')
+#2 {main}
+  thrown in /home/futuremi/public_html/includes/connection.php on line 19
+[21-Dec-2025 01:57:32 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'futuremi'@'fldc2.hostgrap.com' to database 'nfuturemi_al_class_db' in /home/futuremi/public_html/includes/connection.php:19
+Stack trace:
+#0 /home/futuremi/public_html/includes/connection.php(19): mysqli->__construct()
+#1 /home/futuremi/public_html/lib/registrationbackend.php(3): require_once('/home/futuremi/...')
+#2 {main}
+  thrown in /home/futuremi/public_html/includes/connection.php on line 19
+[21-Dec-2025 01:58:03 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'futuremi'@'fldc2.hostgrap.com' to database 'nfuturemi_al_class_db' in /home/futuremi/public_html/includes/connection.php:19
+Stack trace:
+#0 /home/futuremi/public_html/includes/connection.php(19): mysqli->__construct()
+#1 /home/futuremi/public_html/lib/loginbackend.php(3): require_once('/home/futuremi/...')
+#2 {main}
+  thrown in /home/futuremi/public_html/includes/connection.php on line 19
+[21-Dec-2025 02:03:27 UTC] PHP Warning:  Undefined variable $conn in /home/futuremi/public_html/lib/loginbackend.php on line 20
+[21-Dec-2025 02:03:27 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/futuremi/public_html/lib/loginbackend.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/futuremi/public_html/lib/loginbackend.php on line 20
+[21-Dec-2025 02:03:32 UTC] PHP Warning:  Undefined variable $conn in /home/futuremi/public_html/lib/loginbackend.php on line 20
+[21-Dec-2025 02:03:32 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/futuremi/public_html/lib/loginbackend.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/futuremi/public_html/lib/loginbackend.php on line 20
+[21-Dec-2025 02:04:01 UTC] PHP Warning:  Undefined variable $conn in /home/futuremi/public_html/lib/loginbackend.php on line 20
+[21-Dec-2025 02:04:01 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/futuremi/public_html/lib/loginbackend.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/futuremi/public_html/lib/loginbackend.php on line 20
+[21-Dec-2025 02:04:15 UTC] PHP Warning:  Undefined variable $conn in /home/futuremi/public_html/lib/loginbackend.php on line 20
+[21-Dec-2025 02:04:15 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/futuremi/public_html/lib/loginbackend.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/futuremi/public_html/lib/loginbackend.php on line 20
+[21-Dec-2025 02:05:31 UTC] PHP Warning:  Undefined variable $conn in /home/futuremi/public_html/lib/loginbackend.php on line 20
+[21-Dec-2025 02:05:31 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/futuremi/public_html/lib/loginbackend.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/futuremi/public_html/lib/loginbackend.php on line 20
+[21-Dec-2025 02:07:03 UTC] PHP Warning:  Undefined variable $conn in /home/futuremi/public_html/lib/registrationbackend.php on line 65
+[21-Dec-2025 02:07:03 UTC] PHP Fatal error:  Uncaught Error: Call to a member function query() on null in /home/futuremi/public_html/lib/registrationbackend.php:65
+Stack trace:
+#0 {main}
+  thrown in /home/futuremi/public_html/lib/registrationbackend.php on line 65

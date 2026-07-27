@@ -1,0 +1,12 @@
+[20-Dec-2025 13:53:00 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/futuremi/public_html/admin/db_con.php:8
+Stack trace:
+#0 /home/futuremi/public_html/admin/db_con.php(8): mysqli->__construct()
+#1 /home/futuremi/public_html/admin/login.php(3): include('/home/futuremi/...')
+#2 {main}
+  thrown in /home/futuremi/public_html/admin/db_con.php on line 8
+[20-Dec-2025 13:53:05 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: NO) in /home/futuremi/public_html/admin/db_con.php:8
+Stack trace:
+#0 /home/futuremi/public_html/admin/db_con.php(8): mysqli->__construct()
+#1 /home/futuremi/public_html/admin/login.php(3): include('/home/futuremi/...')
+#2 {main}
+  thrown in /home/futuremi/public_html/admin/db_con.php on line 8
